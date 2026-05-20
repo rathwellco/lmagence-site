@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LM Agence</title>
+  <meta name="description" content="LM Agence — site complet bientôt en ligne. Pour information, contactez-nous." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f5f1;
+      --fg: #1a1a1a;
+      --muted: #6b6b6b;
+      --accent: #1a1a1a;
+      --border: #d9d6cf;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+    }
+    .container { max-width: 620px; width: 100%; text-align: center; }
+    .logo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(3rem, 9vw, 4.5rem);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.5rem;
+      line-height: 1;
+    }
+    .tag {
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      margin-bottom: 3.5rem;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.4rem, 4vw, 1.85rem);
+      font-weight: 400;
+      margin-bottom: 0.85rem;
+      letter-spacing: 0;
+    }
+    p.sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2.5rem;
+      max-width: 460px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .lang-divider {
+      width: 30px;
+      height: 1px;
+      background: var(--border);
+      margin: 1.75rem auto;
+    }
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+    .contact a {
+      display: block;
+      padding: 0.95rem 1.25rem;
+      background: transparent;
+      color: var(--fg);
+      text-decoration: none;
+      border: 1px solid var(--fg);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+    .contact a:hover {
+      background: var(--fg);
+      color: var(--bg);
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <div class="logo">LM Agence</div>
+      <div class="tag">lmagence.ca</div>
+
+      <h1>Site web en préparation</h1>
+      <p class="sub">Notre nouveau site sera bientôt en ligne. Pour toute demande d'information, contactez-nous directement.</p>
+
+      <div class="lang-divider"></div>
+
+      <h1>Website coming soon</h1>
+      <p class="sub">Our new site is under construction. For any inquiry, please reach out directly.</p>
+
+      <div class="contact">
+        <a href="tel:">Téléphone · Phone</a>
+        <a href="mailto:">Courriel · Email</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    &copy; <span id="y"></span> LM Agence
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
